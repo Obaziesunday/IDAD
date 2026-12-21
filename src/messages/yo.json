@@ -1,0 +1,44 @@
+{
+  "_meta": { "note": "Yoruba. PARTIAL. TODO translate: every key not in this file shows in English. Run `npm run check-languages` to list them. Needs a native speaker check before launch." },
+  "nav": { "home": "Ilé", "search": "Wá a", "needDad": "Mo nílò Bàbá báyìí", "profile": "Àkọsílẹ̀ mi" },
+  "common": {
+    "next": "Èyí tó kàn", "back": "Padà", "skip": "Fò ó fún báyìí", "save": "Fi pamọ́",
+    "saving": "Ó ń fi pamọ́...", "saved": "A ti fi pamọ́", "loading": "Ó ń bọ̀...",
+    "optional": "kò pọn dandan", "comingSoon": "Ó ń bọ̀ láìpẹ́"
+  },
+  "home": {
+    "greeting": "Ẹ ǹlẹ́! Kí la máa tún ṣe lónìí?",
+    "pickCategory": "Yan ẹ̀ka kan"
+  },
+  "search": { "title": "Wá a", "categoriesTitle": "Àwọn ẹ̀ka" },
+  "categories": {
+    "vehicles": { "name": "Ọkọ̀" },
+    "furniture": { "name": "Àga àti Tábìlì Ilé" },
+    "appliances": { "name": "Ẹ̀rọ Ilé" },
+    "gadgets": { "name": "Ẹ̀rọ Ìgbàlódé" },
+    "plumbing": { "name": "Páìpù Omi àti Ìgbóná" },
+    "electrics": { "name": "Iná Mànàmáná" },
+    "garden": { "name": "Ọgbà àti Ìta" },
+    "everyday": { "name": "Àtúnṣe Ojoojúmọ́" }
+  },
+  "category": { "comingSoonTitle": "Àwọn ìtọ́sọ́nà ń bọ̀ láìpẹ́", "backHome": "Padà sí ilé" },
+  "needDad": { "title": "Mo nílò Bàbá báyìí", "soonBadge": "Ó ń bọ̀ láìpẹ́" },
+  "auth": {
+    "fullName": "Orúkọ rẹ", "password": "Ọ̀rọ̀ aṣínà", "loginButton": "Wọlé",
+    "signupButton": "Ṣí àkọọ́lẹ̀", "or": "tàbí", "goLogin": "Wọlé", "logout": "Jáde"
+  },
+  "onboarding": {
+    "stepOf": "Ìgbésẹ̀ {step} nínú {total}",
+    "languageTitle": "Èdè wo lo fẹ́?",
+    "homeTitle": "Sọ fún wa nípa ilé rẹ",
+    "house": "Ilé", "country": "Orílẹ̀-èdè", "carYear": "Ọdún ọkọ̀",
+    "finish": "Mo ti parí", "goHome": "Lọ sí ilé"
+  },
+  "levels": {
+    "total_beginner": "Mi ò mọ̀ nǹkan rárá",
+    "know_a_little": "Mo mọ̀ díẹ̀",
+    "basic_stuff": "Mo lè ṣe àwọn nǹkan kékeré"
+  },
+  "profile": { "title": "Àkọsílẹ̀ mi", "car": "Ọkọ̀ ayọ́kẹ́lẹ́", "language": "Èdè", "home": "Ilé rẹ" },
+  "language": { "title": "Èdè", "choose": "Yan èdè rẹ" }
+}

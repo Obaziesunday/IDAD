@@ -1,0 +1,44 @@
+{
+  "_meta": { "note": "Hausa. PARTIAL. TODO translate: every key not in this file shows in English. Run `npm run check-languages` to list them. Needs a native speaker check before launch." },
+  "nav": { "home": "Gida", "search": "Nema", "needDad": "Ina Bukatar Baba Yanzu", "profile": "Bayanai na" },
+  "common": {
+    "next": "Na gaba", "back": "Koma", "skip": "Tsallake yanzu", "save": "Ajiye",
+    "saving": "Ana ajiyewa...", "saved": "An ajiye", "loading": "Ana lodawa...",
+    "optional": "ba dole ba", "comingSoon": "Yana zuwa nan ba da jimawa ba"
+  },
+  "home": {
+    "greeting": "Sannu! Me za mu gyara yau?",
+    "pickCategory": "Zaɓi rukuni"
+  },
+  "search": { "title": "Nema", "categoriesTitle": "Rukunoni" },
+  "categories": {
+    "vehicles": { "name": "Ababen Hawa" },
+    "furniture": { "name": "Kayan Daki" },
+    "appliances": { "name": "Na'urorin Gida" },
+    "gadgets": { "name": "Wayoyi da Fasaha" },
+    "plumbing": { "name": "Famfo da Dumama" },
+    "electrics": { "name": "Wutar Lantarki" },
+    "garden": { "name": "Lambu da Waje" },
+    "everyday": { "name": "Gyare-gyaren Yau da Kullum" }
+  },
+  "category": { "comingSoonTitle": "Jagorori suna zuwa nan ba da jimawa ba", "backHome": "Koma gida" },
+  "needDad": { "title": "Ina Bukatar Baba Yanzu", "soonBadge": "Yana zuwa nan ba da jimawa ba" },
+  "auth": {
+    "fullName": "Sunanka", "password": "Kalmar sirri", "loginButton": "Shiga",
+    "signupButton": "Buɗe asusu", "or": "ko", "goLogin": "Shiga", "logout": "Fita"
+  },
+  "onboarding": {
+    "stepOf": "Mataki {step} cikin {total}",
+    "languageTitle": "Wane harshe kake so?",
+    "homeTitle": "Faɗa mana game da gidanka",
+    "house": "Gida", "country": "Ƙasa",
+    "finish": "Na gama", "goHome": "Je gida"
+  },
+  "levels": {
+    "total_beginner": "Ban san komai ba",
+    "know_a_little": "Na san kaɗan",
+    "basic_stuff": "Zan iya yin abubuwa masu sauƙi"
+  },
+  "profile": { "title": "Bayanai na", "car": "Mota", "language": "Harshe", "home": "Gidanka" },
+  "language": { "title": "Harshe", "choose": "Zaɓi harshenka" }
+}

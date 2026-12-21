@@ -1,0 +1,44 @@
+{
+  "_meta": { "note": "Igbo. PARTIAL. TODO translate: every key not in this file shows in English. Run `npm run check-languages` to list them. Needs a native speaker check before launch." },
+  "nav": { "home": "Ụlọ", "search": "Chọọ", "needDad": "Achọrọ m Papa ugbu a", "profile": "Profaịlụ m" },
+  "common": {
+    "next": "Ọzọ", "back": "Laghachi", "skip": "Hapụ ya ugbu a", "save": "Chekwaa",
+    "saving": "Ọ na-echekwa...", "saved": "Echekwala", "loading": "Ọ na-abịa...",
+    "optional": "ọ bụghị iwu", "comingSoon": "Ọ na-abịa n'oge na-adịghị anya"
+  },
+  "home": {
+    "greeting": "Ndewo! Gịnị ka anyị ga-arụzi taa?",
+    "pickCategory": "Họrọ otu ngalaba"
+  },
+  "search": { "title": "Chọọ", "categoriesTitle": "Ngalaba" },
+  "categories": {
+    "vehicles": { "name": "Ụgbọ ala" },
+    "furniture": { "name": "Ngwá Ụlọ" },
+    "appliances": { "name": "Igwe Ụlọ" },
+    "gadgets": { "name": "Ekwentị na Teknụzụ" },
+    "plumbing": { "name": "Ọkpọkọ Mmiri na Okpomọkụ" },
+    "electrics": { "name": "Ọkụ Eletrik" },
+    "garden": { "name": "Ubi na Mpụga" },
+    "everyday": { "name": "Ndozi Kwa Ụbọchị" }
+  },
+  "category": { "comingSoonTitle": "Ntuziaka na-abịa n'oge na-adịghị anya", "backHome": "Laghachi n'ụlọ" },
+  "needDad": { "title": "Achọrọ m Papa ugbu a", "soonBadge": "Ọ na-abịa n'oge na-adịghị anya" },
+  "auth": {
+    "fullName": "Aha gị", "password": "Okwuntughe", "loginButton": "Banye",
+    "signupButton": "Mepụta akaụntụ", "or": "ma ọ bụ", "goLogin": "Banye", "logout": "Pụọ"
+  },
+  "onboarding": {
+    "stepOf": "Nzọụkwụ {step} n'ime {total}",
+    "languageTitle": "Kedu asụsụ ị chọrọ?",
+    "homeTitle": "Gwa anyị maka ụlọ gị",
+    "house": "Ụlọ", "country": "Obodo",
+    "finish": "Emechaala m", "goHome": "Laa n'ụlọ"
+  },
+  "levels": {
+    "total_beginner": "Amaghị m ihe ọ bụla",
+    "know_a_little": "Amaara m ntakịrị",
+    "basic_stuff": "Enwere m ike ime obere ihe"
+  },
+  "profile": { "title": "Profaịlụ m", "car": "Ụgbọ ala", "language": "Asụsụ", "home": "Ụlọ gị" },
+  "language": { "title": "Asụsụ", "choose": "Họrọ asụsụ gị" }
+}

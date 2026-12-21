@@ -1,0 +1,122 @@
+{
+  "_meta": { "note": "French. Needs a check by a native speaker before launch. Any missing key shows in English." },
+  "app": { "name": "Ask Dad", "tagline": "Le papa que tu n'as pas eu, dans ta poche." },
+  "nav": { "home": "Accueil", "search": "Chercher", "needDad": "Papa, vite !", "profile": "Profil" },
+  "common": {
+    "next": "Suivant", "back": "Retour", "skip": "Passer pour l'instant", "save": "Enregistrer",
+    "saving": "Enregistrement...", "saved": "Enregistré", "loading": "Chargement...",
+    "somethingWrong": "Un souci. Réessaie.", "optional": "facultatif", "comingSoon": "Bientôt"
+  },
+  "home": {
+    "greeting": "Salut ! Qu'est-ce qu'on répare aujourd'hui ?",
+    "subtitle": "Pas de honte ici. Choisis une catégorie, on s'en occupe ensemble.",
+    "searchPlaceholder": "Ex : pneu crevé, chaudière L2, prise...",
+    "pickCategory": "Choisis une catégorie",
+    "volunteerTitle": "Je veux être un Papa bénévole",
+    "volunteerBody": "Bricoleur ? Aide quelqu'un gratuitement et gagne des badges."
+  },
+  "search": {
+    "title": "Chercher", "placeholder": "Quel est le problème ?",
+    "hint": "Écris une tâche, un problème ou un code d'erreur comme L2.",
+    "results": "Ce qu'on a trouvé",
+    "noResults": "Rien pour l'instant. Essaie un mot plus simple ou choisis une catégorie.",
+    "categoriesTitle": "Catégories", "jobsTitle": "Tâches", "voice": "Parler", "listening": "J'écoute..."
+  },
+  "categories": {
+    "vehicles": { "name": "Véhicules", "blurb": "Voitures, motos et vélos",
+      "examples": ["Changer un pneu", "Réparer un pneu avec un kit", "Démarrer une voiture avec des câbles", "Vérifier l'huile"] },
+    "furniture": { "name": "Meubles", "blurb": "Meubles en kit, étagères, choses qui bougent",
+      "examples": ["Monter un meuble en kit", "Accrocher un tableau", "Percer un mur sans danger", "Réparer une chaise bancale"] },
+    "appliances": { "name": "Électroménager", "blurb": "Chaudière, lave-linge, frigo",
+      "examples": ["Relancer la chaudière et codes", "Filtre du lave-linge", "Le frigo ne refroidit pas", "Détartrer la bouilloire"] },
+    "gadgets": { "name": "Gadgets et tech", "blurb": "Téléphone, ordi, WiFi, télé",
+      "examples": ["Redémarrer la box WiFi", "Le téléphone ne charge pas", "Installer la télé", "Bourrage d'imprimante"] },
+    "plumbing": { "name": "Plomberie et chauffage", "blurb": "Éviers, toilettes, radiateurs",
+      "examples": ["Purger un radiateur", "Déboucher un évier", "Réparer une chasse d'eau qui coule", "Changer le joint d'un robinet"] },
+    "electrics": { "name": "Électricité et éclairage", "blurb": "Seulement les tâches sûres. Coupe le courant d'abord.",
+      "examples": ["Changer une prise anglaise", "Changer une ampoule", "Changer un fusible"] },
+    "garden": { "name": "Jardin et extérieur", "blurb": "Pelouse, clôture, abri",
+      "examples": ["Réparer un panneau de clôture", "Bases de la tonte", "Réparer la porte de l'abri"] },
+    "everyday": { "name": "Petites réparations", "blurb": "Boutons, fermetures éclair, chaussures",
+      "examples": ["Coudre un bouton", "Réparer une fermeture éclair", "Recoller une chaussure"] }
+  },
+  "category": {
+    "examplesTitle": "Les tâches qu'on te prépare",
+    "comingSoonTitle": "Guides bientôt disponibles",
+    "comingSoonBody": "Papa prépare un thé et écrit tout étape par étape. Reviens bientôt.",
+    "notFound": "Hmm, on ne trouve pas cette catégorie.",
+    "backHome": "Retour à l'accueil"
+  },
+  "needDad": {
+    "title": "Papa, vite !",
+    "body": "Bientôt, tu toucheras ici et un vrai papa bénévole t'aidera en direct.",
+    "soonBadge": "Bientôt",
+    "meanwhile": "En attendant, choisis une catégorie et jette un œil.",
+    "safetyTitle": "Odeur de gaz ou étincelles ?",
+    "safetyBody": "Arrête. Ne touche à rien. Sors de la pièce et appelle un professionnel ou les urgences. Au Royaume-Uni, urgence gaz : 0800 111 999."
+  },
+  "auth": {
+    "loginTitle": "Content de te revoir",
+    "loginSubtitle": "Connecte-toi pour garder tes tâches et, plus tard, avoir de l'aide en direct.",
+    "signupTitle": "Crée ton compte gratuit",
+    "signupSubtitle": "Ça prend une minute. Tu peux visiter sans compte.",
+    "fullName": "Ton nom", "email": "E-mail", "password": "Mot de passe",
+    "passwordHint": "Au moins 6 lettres ou chiffres",
+    "loginButton": "Se connecter", "signupButton": "Créer le compte",
+    "google": "Continuer avec Google", "or": "ou",
+    "noAccount": "Nouveau ici ?", "haveAccount": "Déjà un compte ?",
+    "goSignup": "Créer un compte", "goLogin": "Se connecter",
+    "checkEmail": "Presque fini ! On t'a envoyé un e-mail. Touche le lien, puis reviens te connecter.",
+    "browseInstead": "Juste regarder pour l'instant",
+    "logout": "Se déconnecter",
+    "notConnectedTitle": "Les comptes ne sont pas encore activés",
+    "notConnectedBody": "Le propriétaire de l'appli doit encore connecter Supabase. Tu peux quand même tout regarder."
+  },
+  "onboarding": {
+    "stepOf": "Étape {step} sur {total}",
+    "languageTitle": "Quelle langue préfères-tu ?",
+    "languageBody": "Tu peux la changer quand tu veux dans ton Profil.",
+    "levelTitle": "Tu es bricoleur à quel point ?",
+    "levelBody": "Sois honnête. Tout le monde commence quelque part.",
+    "homeTitle": "Parle-nous de ton logement",
+    "homeBody": "Ça aide Papa à te donner les bonnes étapes. Laisse vide ce que tu ne sais pas.",
+    "propertyType": "J'habite dans",
+    "flat": "Un appartement", "house": "Une maison",
+    "country": "Pays", "countryPlaceholder": "ex. Royaume-Uni",
+    "boilerMake": "Marque de la chaudière", "boilerMakePlaceholder": "ex. Worcester, Baxi, Vaillant",
+    "boilerModel": "Modèle de la chaudière", "boilerModelPlaceholder": "Écrit devant ou sur le côté",
+    "carMake": "Marque de la voiture", "carMakePlaceholder": "ex. Ford",
+    "carModel": "Modèle de la voiture", "carModelPlaceholder": "ex. Fiesta",
+    "carYear": "Année de la voiture", "carYearPlaceholder": "ex. 2016",
+    "finish": "C'est fini",
+    "savedLocally": "Enregistré sur ce téléphone. Crée un compte gratuit pour le garder et avoir de l'aide en direct plus tard.",
+    "makeAccount": "Créer un compte gratuit",
+    "doneTitle": "Bien joué !",
+    "goHome": "Aller à l'accueil"
+  },
+  "levels": {
+    "total_beginner": "Grand débutant", "total_beginner_body": "Jamais vraiment fait. Montre-moi tout.",
+    "know_a_little": "Je connais un peu", "know_a_little_body": "J'ai déjà fait une ou deux tâches.",
+    "basic_stuff": "Je sais faire les bases", "basic_stuff_body": "J'ai juste besoin d'un petit rappel."
+  },
+  "profile": {
+    "title": "Profil", "guest": "Tu visites en invité",
+    "guestBody": "Crée un compte gratuit pour garder tes tâches et, bientôt, avoir l'aide d'un papa bénévole.",
+    "level": "Ton niveau", "noLevel": "Pas encore choisi",
+    "home": "Ton logement", "noHome": "Pas encore de logement enregistré",
+    "editHome": "Modifier mon logement et mon niveau",
+    "boiler": "Chaudière", "car": "Voiture", "language": "Langue",
+    "volunteerTitle": "Je veux être un Papa bénévole",
+    "volunteerBody": "Partage ce que tu sais. Aide quelqu'un gratuitement."
+  },
+  "volunteer": {
+    "title": "Devenir Papa bénévole",
+    "body": "Merci de vouloir aider. Bientôt, tu choisiras tes catégories, tes horaires, et tu recevras une alerte quand quelqu'un a besoin de toi.",
+    "what1": "Choisis les catégories où tu peux aider",
+    "what2": "Indique tes langues et tes horaires libres",
+    "what3": "Gagne des points et des badges à chaque aide",
+    "soon": "Les inscriptions ouvrent bientôt. On te préviendra."
+  },
+  "language": { "title": "Langue", "choose": "Choisis ta langue" },
+  "install": { "title": "Mets Ask Dad sur ton écran d'accueil", "button": "Installer", "dismiss": "Pas maintenant" }
+}

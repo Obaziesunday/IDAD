@@ -1,0 +1,192 @@
+{
+  "app": {
+    "name": "Ask Dad",
+    "tagline": "The dad you did not have, in your pocket."
+  },
+  "nav": {
+    "home": "Home",
+    "search": "Search",
+    "needDad": "Need Dad Now",
+    "profile": "Profile"
+  },
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip for now",
+    "save": "Save",
+    "saving": "Saving...",
+    "saved": "Saved",
+    "loading": "Loading...",
+    "somethingWrong": "Something went wrong. Give it another go.",
+    "optional": "optional",
+    "comingSoon": "Coming soon"
+  },
+  "home": {
+    "greeting": "Alright? What needs fixing today?",
+    "subtitle": "No shame here. Pick a category and we will sort it together.",
+    "searchPlaceholder": "Try: flat tyre, boiler L2, plug...",
+    "pickCategory": "Pick a category",
+    "volunteerTitle": "I want to volunteer as a Dad",
+    "volunteerBody": "Handy? Help someone for free and earn badges."
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "What is the problem?",
+    "hint": "Type a job, a problem or an error code like L2.",
+    "results": "What we found",
+    "noResults": "Nothing yet for that one. Try a simpler word, or pick a category.",
+    "categoriesTitle": "Categories",
+    "jobsTitle": "Jobs",
+    "voice": "Speak",
+    "listening": "Listening..."
+  },
+  "categories": {
+    "vehicles": {
+      "name": "Vehicles",
+      "blurb": "Cars, motorbikes and bikes",
+      "examples": ["Change a tyre", "Plug a tyre", "Jump start a car", "Check oil"]
+    },
+    "furniture": {
+      "name": "House Furniture",
+      "blurb": "Flat pack, shelves and wobbly bits",
+      "examples": ["Build flat pack", "Hang a picture", "Drill a wall safely", "Fix a wobbly chair"]
+    },
+    "appliances": {
+      "name": "Home Appliances",
+      "blurb": "Boiler, washing machine, fridge",
+      "examples": ["Boiler reset and codes", "Washing machine filter", "Fridge not cooling", "Kettle descaling"]
+    },
+    "gadgets": {
+      "name": "Gadgets and Tech",
+      "blurb": "Phone, laptop, WiFi, TV",
+      "examples": ["WiFi router reset", "Phone not charging", "TV setup", "Printer jam"]
+    },
+    "plumbing": {
+      "name": "Plumbing and Heating",
+      "blurb": "Sinks, toilets, radiators",
+      "examples": ["Bleed a radiator", "Unblock a sink", "Fix running toilet", "Change tap washer"]
+    },
+    "electrics": {
+      "name": "Electrics and Lighting",
+      "blurb": "Safe jobs only. Power off first.",
+      "examples": ["Change a UK plug", "Change a light bulb", "Change a fuse"]
+    },
+    "garden": {
+      "name": "Garden and Outdoor",
+      "blurb": "Lawn, fence, shed",
+      "examples": ["Fix a fence panel", "Mow basics", "Fix a shed door"]
+    },
+    "everyday": {
+      "name": "Everyday Repairs",
+      "blurb": "Buttons, zips, shoes",
+      "examples": ["Sew a button", "Fix a zip", "Glue a shoe"]
+    }
+  },
+  "category": {
+    "examplesTitle": "Jobs we are getting ready for you",
+    "comingSoonTitle": "Guides coming soon",
+    "comingSoonBody": "Dad is putting the kettle on and writing these up step by step. Check back soon.",
+    "notFound": "Hmm, we could not find that category.",
+    "backHome": "Back to home"
+  },
+  "needDad": {
+    "title": "Need Dad Now",
+    "body": "Soon you will tap here and a real volunteer dad will talk you through your job, live.",
+    "soonBadge": "Coming soon",
+    "meanwhile": "Meanwhile, pick a category and have a look around.",
+    "safetyTitle": "Smell gas or see sparks?",
+    "safetyBody": "Stop. Do not touch anything. Leave the room and call a professional or the emergency number. In the UK, gas emergency is 0800 111 999."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Log in to save your jobs and get live help later.",
+    "signupTitle": "Make your free account",
+    "signupSubtitle": "It takes a minute. You can browse without one.",
+    "fullName": "Your name",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 6 letters or numbers",
+    "loginButton": "Log in",
+    "signupButton": "Create account",
+    "google": "Continue with Google",
+    "or": "or",
+    "noAccount": "New here?",
+    "haveAccount": "Already have an account?",
+    "goSignup": "Make an account",
+    "goLogin": "Log in",
+    "checkEmail": "Nearly there! We sent you an email. Tap the link in it, then come back and log in.",
+    "browseInstead": "Just browse for now",
+    "logout": "Log out",
+    "notConnectedTitle": "Accounts are not switched on yet",
+    "notConnectedBody": "The app owner still needs to connect Supabase. You can still browse everything."
+  },
+  "onboarding": {
+    "stepOf": "Step {step} of {total}",
+    "languageTitle": "Which language do you prefer?",
+    "languageBody": "You can change this any time in your Profile.",
+    "levelTitle": "How handy are you right now?",
+    "levelBody": "Be honest. Everyone starts somewhere.",
+    "homeTitle": "Tell us about your home",
+    "homeBody": "This helps Dad give you the right steps. Leave out anything you do not know.",
+    "propertyType": "I live in a",
+    "flat": "Flat",
+    "house": "House",
+    "country": "Country",
+    "countryPlaceholder": "e.g. United Kingdom",
+    "boilerMake": "Boiler make",
+    "boilerMakePlaceholder": "e.g. Worcester, Baxi, Vaillant",
+    "boilerModel": "Boiler model",
+    "boilerModelPlaceholder": "Written on the front or side",
+    "carMake": "Car make",
+    "carMakePlaceholder": "e.g. Ford",
+    "carModel": "Car model",
+    "carModelPlaceholder": "e.g. Fiesta",
+    "carYear": "Car year",
+    "carYearPlaceholder": "e.g. 2016",
+    "finish": "All done",
+    "savedLocally": "Saved on this phone. Make a free account to keep it safe and get live help later.",
+    "makeAccount": "Make a free account",
+    "doneTitle": "Nice one!",
+    "goHome": "Take me home"
+  },
+  "levels": {
+    "total_beginner": "Total beginner",
+    "total_beginner_body": "Never really done this. Show me everything.",
+    "know_a_little": "I know a little",
+    "know_a_little_body": "I have done one or two jobs before.",
+    "basic_stuff": "I can do basic stuff",
+    "basic_stuff_body": "I just need a quick reminder."
+  },
+  "profile": {
+    "title": "Profile",
+    "guest": "You are browsing as a guest",
+    "guestBody": "Make a free account to save jobs and, soon, get live help from a volunteer dad.",
+    "level": "Your level",
+    "noLevel": "Not set yet",
+    "home": "Your home",
+    "noHome": "No home saved yet",
+    "editHome": "Edit my home and level",
+    "boiler": "Boiler",
+    "car": "Car",
+    "language": "Language",
+    "volunteerTitle": "I want to volunteer as a Dad",
+    "volunteerBody": "Share what you know. Help someone for free."
+  },
+  "volunteer": {
+    "title": "Volunteer as a Dad",
+    "body": "Thank you for wanting to help. Soon you will pick the categories you know, set when you are free, and get a ping when someone needs you.",
+    "what1": "Pick the categories you can help with",
+    "what2": "Set your languages and free times",
+    "what3": "Earn points and badges for every person you help",
+    "soon": "Signup opens soon. We will let you know."
+  },
+  "language": {
+    "title": "Language",
+    "choose": "Choose your language"
+  },
+  "install": {
+    "title": "Put Ask Dad on your home screen",
+    "button": "Install",
+    "dismiss": "Not now"
+  }
+}

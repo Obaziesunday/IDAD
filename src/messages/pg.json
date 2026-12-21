@@ -1,0 +1,122 @@
+{
+  "_meta": { "note": "Nigerian Pidgin. Needs a check by a native speaker before launch. Any missing key shows in English." },
+  "app": { "name": "Ask Dad", "tagline": "The papa wey you no get, for your pocket." },
+  "nav": { "home": "Home", "search": "Find am", "needDad": "I Need Papa Now", "profile": "My Profile" },
+  "common": {
+    "next": "Next one", "back": "Go back", "skip": "Leave am for now", "save": "Save am",
+    "saving": "E dey save...", "saved": "E don save", "loading": "E dey load...",
+    "somethingWrong": "Wahala small. Try am again.", "optional": "if you like", "comingSoon": "E dey come soon"
+  },
+  "home": {
+    "greeting": "How far? Wetin we go fix today?",
+    "subtitle": "No shame here. Pick one category, we go sort am together.",
+    "searchPlaceholder": "Try: tyre don burst, boiler L2, plug...",
+    "pickCategory": "Pick one category",
+    "volunteerTitle": "I wan volunteer as Papa",
+    "volunteerBody": "You sabi work with hand? Help person free, collect badge."
+  },
+  "search": {
+    "title": "Find am", "placeholder": "Wetin be the problem?",
+    "hint": "Type the work, the problem, or error code like L2.",
+    "results": "Wetin we find",
+    "noResults": "Nothing for that one yet. Try simple word, or pick category.",
+    "categoriesTitle": "Categories", "jobsTitle": "Work", "voice": "Talk am", "listening": "I dey hear you..."
+  },
+  "categories": {
+    "vehicles": { "name": "Moto and Bike", "blurb": "Car, okada and bicycle",
+      "examples": ["Change tyre", "Plug tyre", "Jump start car", "Check engine oil"] },
+    "furniture": { "name": "House Furniture", "blurb": "Flat pack, shelf, things wey dey shake",
+      "examples": ["Build flat pack", "Hang picture for wall", "Drill wall safe safe", "Fix chair wey dey shake"] },
+    "appliances": { "name": "House Machine", "blurb": "Boiler, washing machine, fridge",
+      "examples": ["Reset boiler and the codes", "Washing machine filter", "Fridge no dey cold", "Clean kettle"] },
+    "gadgets": { "name": "Gadget and Tech", "blurb": "Phone, laptop, WiFi, TV",
+      "examples": ["Reset WiFi router", "Phone no dey charge", "Set up TV", "Paper hook for printer"] },
+    "plumbing": { "name": "Pipe and Heating", "blurb": "Sink, toilet, radiator",
+      "examples": ["Bleed radiator", "Unblock sink", "Fix toilet wey water no dey stop", "Change tap washer"] },
+    "electrics": { "name": "Light and Electric", "blurb": "Only safe work. Off the power first.",
+      "examples": ["Change UK plug", "Change light bulb", "Change fuse"] },
+    "garden": { "name": "Garden and Outside", "blurb": "Grass, fence, shed",
+      "examples": ["Fix fence panel", "How to cut grass", "Fix shed door"] },
+    "everyday": { "name": "Small Small Repair", "blurb": "Button, zip, shoe",
+      "examples": ["Sew button", "Fix zip", "Gum shoe"] }
+  },
+  "category": {
+    "examplesTitle": "Work wey we dey prepare for you",
+    "comingSoonTitle": "Guide dey come soon",
+    "comingSoonBody": "Papa dey write am step by step. Check back soon.",
+    "notFound": "Ehn, we no see that category.",
+    "backHome": "Go back home"
+  },
+  "needDad": {
+    "title": "I Need Papa Now",
+    "body": "Soon, you go press here and real volunteer papa go talk you through the work, live.",
+    "soonBadge": "E dey come soon",
+    "meanwhile": "For now, pick one category and look around.",
+    "safetyTitle": "You dey smell gas or see spark?",
+    "safetyBody": "Stop. No touch anything. Comot from the room and call professional or emergency number. For UK, gas emergency na 0800 111 999."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Log in to save your work and get live help later.",
+    "signupTitle": "Open your free account",
+    "signupSubtitle": "E no pass one minute. You fit look around without account.",
+    "fullName": "Your name", "email": "Email", "password": "Password",
+    "passwordHint": "At least 6 letter or number",
+    "loginButton": "Log in", "signupButton": "Open account",
+    "google": "Continue with Google", "or": "or",
+    "noAccount": "You new here?", "haveAccount": "You don get account?",
+    "goSignup": "Open account", "goLogin": "Log in",
+    "checkEmail": "E don almost finish! We send you email. Press the link inside, then come back log in.",
+    "browseInstead": "Make I just look around",
+    "logout": "Log out",
+    "notConnectedTitle": "Account never on yet",
+    "notConnectedBody": "The app owner never connect Supabase yet. You fit still look everything."
+  },
+  "onboarding": {
+    "stepOf": "Step {step} of {total}",
+    "languageTitle": "Which language you like?",
+    "languageBody": "You fit change am anytime for your Profile.",
+    "levelTitle": "How you sabi work with hand?",
+    "levelBody": "Talk true. Everybody start from somewhere.",
+    "homeTitle": "Tell us about your house",
+    "homeBody": "E go help Papa give you correct steps. Leave anything wey you no know.",
+    "propertyType": "I dey live for",
+    "flat": "Flat", "house": "House",
+    "country": "Country", "countryPlaceholder": "like United Kingdom",
+    "boilerMake": "Boiler brand", "boilerMakePlaceholder": "like Worcester, Baxi, Vaillant",
+    "boilerModel": "Boiler model", "boilerModelPlaceholder": "E dey write for front or side",
+    "carMake": "Car brand", "carMakePlaceholder": "like Toyota",
+    "carModel": "Car model", "carModelPlaceholder": "like Corolla",
+    "carYear": "Car year", "carYearPlaceholder": "like 2016",
+    "finish": "I don finish",
+    "savedLocally": "E don save for this phone. Open free account make e safe, and get live help later.",
+    "makeAccount": "Open free account",
+    "doneTitle": "Correct!",
+    "goHome": "Carry me go home"
+  },
+  "levels": {
+    "total_beginner": "I no sabi at all", "total_beginner_body": "I never do am before. Show me everything.",
+    "know_a_little": "I sabi small", "know_a_little_body": "I don do one or two before.",
+    "basic_stuff": "I fit do the basic", "basic_stuff_body": "I just need small reminder."
+  },
+  "profile": {
+    "title": "My Profile", "guest": "You dey look as guest",
+    "guestBody": "Open free account to save work and, soon, get live help from volunteer papa.",
+    "level": "Your level", "noLevel": "You never set am",
+    "home": "Your house", "noHome": "You never save house",
+    "editHome": "Change my house and level",
+    "boiler": "Boiler", "car": "Car", "language": "Language",
+    "volunteerTitle": "I wan volunteer as Papa",
+    "volunteerBody": "Share wetin you sabi. Help person free."
+  },
+  "volunteer": {
+    "title": "Volunteer as Papa",
+    "body": "Thank you say you wan help. Soon you go pick the category wey you sabi, set when you free, and we go ping you when person need you.",
+    "what1": "Pick the category wey you fit help",
+    "what2": "Set your language and free time",
+    "what3": "Collect point and badge for every person you help",
+    "soon": "Signup go open soon. We go tell you."
+  },
+  "language": { "title": "Language", "choose": "Choose your language" },
+  "install": { "title": "Put Ask Dad for your phone home screen", "button": "Install", "dismiss": "No be now" }
+}
